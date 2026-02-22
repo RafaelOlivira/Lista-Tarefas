@@ -1,0 +1,124 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* Header da página */
+header{ /* Topo da página */
+    padding: 0;
+    background-color: #483D8B;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    column-gap: 600px;
+    
+}
+header h1{ /* Titulo da página  ( Topo da tela )*/
+    margin: 0;
+    margin-left: 10px;    
+    color: whitesmoke;
+    cursor: default;
+}
+header p{ /* Paragrafo no topo da tela */
+    margin: 0;
+    color: whitesmoke;
+    font-size: 25px;
+    cursor: default;
+}
+
+/* Fim */
+
+/* Conteudo principal */
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 100px);
+    gap: 200px;
+}
+
+.contentMain{ /* Caixa para adicionar as tarefas */
+    border: 1px solid black;
+    border-radius: 7px;
+    background-color: #d1cee4;
+    height: 500px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: rgb(41, 38, 38);
+    gap: 100px;
+    box-shadow: 5px 10px black;
+}
+.contentMain h2{
+    cursor: default;
+}
+.contentMain .createTask{ /* Caixa para adicionar as tarefas */
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    width: 50%;
+}
+
+.createTask label{
+    font-size: 20px;
+}
+
+.createTask input{
+    padding-top:10px;
+    padding-bottom:10px;
+    padding-left: 4px;
+    border: 1px solid black;
+    border-radius: 3px;
+}
+
+.createTask button{
+    padding-top: 7px;
+    padding-bottom: 7px;
+    border: 1px solid black;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: #ffffff;
+}
+
+.createTask button:hover{
+    transform: scale(1.03);
+    background-color: #6961a1;
+    color: whitesmoke;
+}
+/* Fim */
+
+/* Exibir tarefas */
+
+.tasksCreated{
+    border: 1px solid black;
+    border-radius: 7px;
+    background-color: #d1cee4;
+    height: 500px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: rgb(41, 38, 38);
+    box-shadow: 5px 10px black;
+}
+.tasksCreated button{ /* Botão da nova tela para exibir as tarefas*/
+    padding-top: 7px;
+    padding-bottom: 7px;
+    border: 1px solid black;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: #ffffff;
+    width: 200px;
+    margin-top: 5px;
+}
+.tasksCreated button:hover{
+    transform: scale(1.05);
+    background-color: #6961a1;
+    color: whitesmoke;
+}
+/* Fim */
+
+
+
