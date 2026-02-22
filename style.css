@@ -1,8 +1,28 @@
+/* Configurações globais */
 body{
     margin: 0;
     padding: 0;
     font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
+button{
+    padding-top: 7px;
+    padding-bottom: 7px;
+    border: 1px solid black;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: #ffffff;
+}
+
+button:hover{
+    transform: scale(1.03);
+    background-color: #6961a1;
+    color: whitesmoke;
+}
+
+p{
+    cursor: default;
+}
+/* Fim * /
 
 /* Header da página */
 header{ /* Topo da página */
@@ -28,6 +48,88 @@ header p{ /* Paragrafo no topo da tela */
 }
 
 /* Fim */
+
+/* Caixas de dialogo */
+dialog{ /*Boas vindas*/
+    border: 1px solid black;
+    border-radius: 4px;
+}
+.containerPop{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 300px;
+    height: 250px;
+}
+.containerPop p {
+    font-size: 20px;
+    margin: 0;
+}
+.containerPop span{
+    color: rgb(75, 70, 70);
+}
+.containerPop button{
+    margin-top: 20px;
+}
+
+
+
+.containerTarefaVazia{ /*Erro tarefa não digitada*/
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 300px;
+    height: 250px;
+}
+
+.containerTarefaVazia p{
+    font-size: 20px;
+    margin: 0;
+}
+.containerTarefaVazia button{
+    margin-top: 20px;
+}
+
+
+
+.containerTarefaLimite{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 300px;
+    height: 250px;
+}
+
+.containerTarefaLimite p{
+    font-size: 20px;
+    margin: 0;
+}
+
+.containerTarefaLimite button{
+    margin-top: 20px;
+}
+
+
+.containerDesejaExcluir{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 300px;
+    height: 250px;
+}
+.containerDesejaExcluir p{
+    font-size: 20px;
+    margin: 0;
+}
+
+.containerDesejaExcluir button{
+    margin-top: 20px;
+}
+#simButton:hover{
+    background-color: red;
+}
+
+/* Fim dos Dialogs */
 
 /* Conteudo principal */
 main{
@@ -73,20 +175,6 @@ main{
     border-radius: 3px;
 }
 
-.createTask button{
-    padding-top: 7px;
-    padding-bottom: 7px;
-    border: 1px solid black;
-    border-radius: 4px;
-    cursor: pointer;
-    background-color: #ffffff;
-}
-
-.createTask button:hover{
-    transform: scale(1.03);
-    background-color: #6961a1;
-    color: whitesmoke;
-}
 /* Fim */
 
 /* Exibir tarefas */
