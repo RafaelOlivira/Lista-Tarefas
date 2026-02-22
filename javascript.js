@@ -22,6 +22,10 @@ function showTasks(task){ // Exibindo as tarefas na caixa
         newElement.appendChild(h2Tasks)
         newElement.classList.add("tasksCreated")
     }
+    if(newElement.childElementCount == 12){
+        alert("Número máximo de Tarefas atingido!\nMuitas tarefas fazem mal para o bem estar!\nUma coisa de cada vez!")
+        return
+    }
     let buttonElementTask = document.createElement("button")
     buttonElementTask.addEventListener("click", (evt)=>{ // Criar evento nos botões
         let button = evt.target
